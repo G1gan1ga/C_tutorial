@@ -6,6 +6,7 @@ int main(void) {
     printf("Enter two numbers: ");
     if (scanf("%d %d", &a, &b) != 2) {
         return 1;
+        
     }
 
     sum = a + b;
