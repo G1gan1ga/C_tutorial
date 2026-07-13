@@ -7,7 +7,6 @@ int main(void) {
     if (scanf("%d %d", &a, &b) != 2) {
         return 1;
 
-        
     }
 
     sum = a + b;
