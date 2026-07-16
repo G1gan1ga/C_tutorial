@@ -12,5 +12,5 @@ int main(void) {
     sum = a + b;
     printf("Sum: %d\n", sum);
 
-    return 0;
+    return 1;
 }
